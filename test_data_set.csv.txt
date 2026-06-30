@@ -1,0 +1,4 @@
+Patient Age,Genes in mother's side,Inherited from father,Maternal gene,Paternal gene,Blood cell count (mcL),Mother's age,Father's age,Respiratory Rate (breaths/min),Gender,White Blood cell count (thousand per microliter)
+10,Yes,No,No,Yes,5.11,33,53,Normal,Male,8.17
+5,No,Yes,No,No,4.87,48,60,Tachypnea,Female,6.88
+13,Yes,Yes,Yes,No,5.08,21,45,Normal,Male,9.06
